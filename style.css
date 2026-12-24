@@ -1,0 +1,532 @@
+/* =================================
+   ROYAL BITES - PREMIUM DESIGN
+================================= */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Arial', sans-serif;
+	background: #fffaf2;
+	color: #29231d;
+	line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+	background: #17130f;
+	color: white;
+	padding: 20px 8%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.logo {
+	color: #e5a83b;
+	font-size: 27px;
+}
+
+nav {
+	display: flex;
+	gap: 25px;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	font-size: 15px;
+	transition: 0.3s;
+}
+
+nav a:hover {
+	color: #e5a83b;
+}
+
+/* HERO SECTION */
+.hero {
+	min-height: 620px;
+	background:
+		linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+		url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: white;
+	padding: 40px 20px;
+}
+
+.hero-content {
+	max-width: 800px;
+}
+
+.hero-subtitle {
+	color: #e5a83b;
+	font-weight: bold;
+	letter-spacing: 4px;
+	margin-bottom: 20px;
+}
+
+.hero h1 {
+	font-size: 55px;
+	line-height: 1.2;
+	margin-bottom: 20px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+	font-size: 19px;
+	margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+	display: inline-block;
+	background: #d99a27;
+	color: #17130f;
+	padding: 14px 27px;
+	text-decoration: none;
+	border-radius: 5px;
+	font-weight: bold;
+	border: none;
+	cursor: pointer;
+	margin: 5px;
+	transition: 0.3s;
+}
+
+.btn:hover {
+	background: #f0bd59;
+	transform: translateY(-3px);
+}
+
+/* COMMON SECTIONS */
+section:not(.hero) {
+	padding: 75px 8%;
+	text-align: center;
+}
+
+.section-heading {
+	margin-bottom: 35px;
+}
+
+.section-heading > p:first-child {
+	color: #c18a2d;
+	font-size: 13px;
+	font-weight: bold;
+	letter-spacing: 3px;
+}
+
+.section-heading h2 {
+	font-size: 35px;
+	color: #302116;
+	margin-top: 8px;
+}
+
+/* ABOUT */
+.about {
+	background: #fffaf2;
+}
+
+.about-text {
+	max-width: 700px;
+	margin: auto;
+	font-size: 17px;
+	line-height: 2;
+	color: #665b50;
+}
+
+/* MENU */
+.menu {
+	background: #f3ebdf;
+}
+
+.food-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 25px;
+	max-width: 1100px;
+	margin: auto;
+}
+
+.food {
+	background: white;
+	padding: 18px;
+	border-radius: 12px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+	transition: 0.3s;
+}
+
+.food:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.food img {
+	width: 100%;
+	height: 210px;
+	object-fit: cover;
+	border-radius: 9px;
+	margin-bottom: 15px;
+}
+
+.food h3 {
+	font-size: 21px;
+	margin-bottom: 8px;
+}
+
+.food p {
+	color: #777;
+	font-size: 14px;
+	margin-bottom: 12px;
+}
+
+.food h4 {
+	color: #c18a2d;
+	font-size: 22px;
+}
+
+/* BOOKING */
+.booking {
+	background: #fffaf2;
+}
+
+#bookingForm {
+	max-width: 500px;
+	margin: auto;
+	background: white;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+#bookingForm input,
+#bookingForm select {
+	width: 100%;
+	padding: 14px;
+	margin-bottom: 18px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	font-size: 15px;
+	outline: none;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus {
+	border-color: #d99a27;
+}
+
+#bookingForm button {
+	width: 100%;
+	font-size: 16px;
+}
+
+/* CONTACT */
+.contact {
+	background: #f3ebdf;
+}
+
+.contact > p {
+	margin-bottom: 15px;
+	font-size: 17px;
+}
+
+/* NOTIFICATION */
+.alert-success {
+	background: #d4edda;
+	color: #155724;
+	padding: 15px;
+	margin: 15px auto;
+	max-width: 600px;
+	text-align: center;
+	border-radius: 8px;
+	font-weight: bold;
+	border: 1px solid #c3e6cb;
+}
+/* ERROR NOTIFICATION */
+
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 600px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px solid #f5c6cb;
+}
+/* FOOTER */
+footer {
+	background: #17130f;
+	color: white;
+	text-align: center;
+	padding: 30px 15px;
+}
+
+footer h3 {
+	color: #e5a83b;
+	font-size: 24px;
+	margin-bottom: 10px;
+}
+
+footer p {
+	margin: 5px 0;
+	font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+	.header {
+		flex-direction: column;
+		gap: 15px;
+		padding: 18px;
+	}
+
+	nav {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 15px;
+	}
+
+	.hero {
+		min-height: 480px;
+	}
+
+	.hero h1 {
+		font-size: 36px;
+	}
+
+	.hero-content > p:not(.hero-subtitle) {
+		font-size: 16px;
+	}
+
+	.section-heading h2 {
+		font-size: 28px;
+	}
+
+	.food-container {
+		grid-template-columns: 1fr;
+	}
+
+	.food {
+		max-width: 400px;
+		width: 100%;
+		margin: auto;
+	}
+
+	section:not(.hero) {
+		padding: 55px 20px;
+	}
+
+	#bookingForm {
+		padding: 20px;
+	}
+}
+
+@media (max-width: 400px) {
+	.logo {
+		font-size: 23px;
+	}
+
+	nav {
+		gap: 10px;
+	}
+
+	nav a {
+		font-size: 13px;
+	}
+
+	.hero h1 {
+		font-size: 29px;
+	}
+}
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery {
+    padding: 80px 8%;
+    background: #fffaf2;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    height: 280px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Mobile Gallery */
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 230px;
+    }
+}
+/* =========================
+   CUSTOMER REVIEWS
+========================= */
+
+.reviews {
+    background: #f3ebdf;
+}
+
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.review-card {
+    background: #fff;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+}
+
+.stars {
+    color: #d99a27;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #665b50;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.review-card h3 {
+    color: #302116;
+    margin-bottom: 5px;
+}
+
+.review-card span {
+    color: #999;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================
+   OPENING HOURS
+========================= */
+
+.hours {
+    background: #fffaf2;
+}
+
+.hours-container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.hours-row:last-child {
+    border-bottom: none;
+}
+
+.hours-row span {
+    color: #665b50;
+}
+
+.hours-row strong {
+    color: #c18a2d;
+}
+
+@media (max-width: 500px) {
+    .hours-row {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* WHATSAPP BOOKING BUTTON */
+
+.whatsapp-btn {
+    background: #25D366;
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    background: #1da851;
+    color: white;
+}
+/* GOOGLE MAP SECTION */
+
+.map-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.map-container p {
+    margin-top: 12px;
+    color: #c18a2d;
+    font-weight: bold;
+    font-size: 14px;
+}
